@@ -1,13 +1,13 @@
-# Cashu Wallet App
+# Cashu Donations App
 
-A simple web application that allows users to receive Wallet using the [Cashu](https://cashu.space/) ecash protocol. Built with Vite, TypeScript, and vanilla JavaScript.
+A simple web application that allows users to receive Donations using the [Cashu](https://cashu.space/) ecash protocol. Built with Vite, TypeScript, and vanilla JavaScript.
 
 ## Features
 
-- **User Registration**: Register your Nostr public key to receive Wallet
+- **User Registration**: Register your Nostr public key to receive Donations
 - **Create Donation Links**: Generate unique payment links and QR codes
-- **Receive Payments**: Accept Cashu tokens as Wallet
-- **Payment History**: View your received Wallet
+- **Receive Payments**: Accept Cashu tokens as Donations
+- **Payment History**: View your received Donations
 
 ## Setup
 
