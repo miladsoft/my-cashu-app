@@ -1,0 +1,173 @@
+:root {
+  font-family: system-ui, Avenir, Helvetica, Arial, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+
+  color-scheme: light dark;
+  color: rgba(255, 255, 255, 0.87);
+  background-color: #242424;
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  margin: 0;
+  display: flex;
+  place-items: center;
+  min-width: 320px;
+  min-height: 100vh;
+}
+
+#app {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+  width: 100%;
+}
+
+.container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1.5rem;
+}
+
+h1 {
+  font-size: 3.2em;
+  line-height: 1.1;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  width: 100%;
+  max-width: 400px;
+}
+
+input, button {
+  padding: 0.6em 1.2em;
+  font-size: 1em;
+  font-weight: 500;
+  font-family: inherit;
+  border-radius: 8px;
+  border: 1px solid transparent;
+}
+
+input {
+  background-color: #1a1a1a;
+  color: rgba(255, 255, 255, 0.87);
+}
+
+button {
+  cursor: pointer;
+  background-color: #cab605;
+  color: #ffffff;
+  transition: background-color 0.25s;
+}
+
+button:hover {
+  background-color: #d6b600;
+}
+
+button:focus,
+button:focus-visible {
+  outline: 4px auto -webkit-focus-ring-color;
+}
+
+.qr-code {
+  background-color: white;
+  padding: 1rem;
+  border-radius: 4px;
+  margin: 1rem 0;
+}
+
+.success {
+  color: #4caf50;
+}
+
+.error {
+  color: #f44336;
+}
+
+.card {
+  padding: 2em;
+  background-color: #1a1a1a;
+  border-radius: 8px;
+  margin: 1rem 0;
+  width: 100%;
+  max-width: 400px;
+}
+
+.card h3 {
+  margin-top: 0;
+}
+
+.history-item {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 0.5rem;
+  padding-bottom: 0.5rem;
+  border-bottom: 1px solid #333;
+}
+
+.token-details {
+  text-align: left;
+  word-break: break-all;
+  background-color: #1a1a1a;
+  padding: 1rem;
+  border-radius: 8px;
+  font-family: monospace;
+  max-height: 200px;
+  overflow-y: auto;
+}
+
+.link-display {
+  word-break: break-all;
+  background-color: #1a1a1a;
+  padding: 0.5rem;
+  border-radius: 4px;
+  margin: 1rem 0;
+  user-select: all;
+  font-family: monospace;
+}
+
+nav {
+  display: flex;
+  gap: 1rem;
+  margin-bottom: 2rem;
+}
+
+nav a {
+  color: #e7b100;
+  text-decoration: inherit;
+  cursor: pointer;
+}
+
+nav a:hover {
+  color: #e6bb00;
+}
+
+@media (prefers-color-scheme: light) {
+  :root {
+    color: #213547;
+    background-color: #ffffff;
+  }
+  
+  input {
+    background-color: #f9f9f9;
+    color: #213547;
+  }
+  
+  .card, .token-details, .link-display {
+    background-color: #f9f9f9;
+  }
+  
+  .history-item {
+    border-bottom: 1px solid #ddd;
+  }
+}
